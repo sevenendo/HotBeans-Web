@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact Us - HotBeans</title>
     <link rel="stylesheet" href="style.css">
+    <script src="contactus.js"></script>
+
 </head>
 <body>
     <nav>
@@ -36,8 +38,12 @@
     </nav>
     <section class="sub-header">
         <h1>Contact Us</h1>
-        <p>If you have any questions or need more information, feel free to reach out using the details below. We're here to help.</p>
     </section>
+
+    <div class="contact-intro">
+        <p>If you have any questions or need more information, feel free to reach out using the details below.<br>We're here to help.</p>
+
+    </div>
     
     
     <section class="location">
@@ -74,13 +80,27 @@
             </div>
         </div>
 <div class="contact-col">
-    
-  <input type="hidden" name="access_key" value="4eb6db24-84b0-413d-914b-84ffa39ad8a2">
-        <input type="text" name="name" placeholder="Enter your full name" required>
-        <input type="email"name="email" placeholder="Enter your email address " required>
-        <input type="text" name="subject" placeholder="Enter yout subject" required>
-        <textarea rows="8" name="message" placeholder="Message" required></textarea>
-        <button type="submit" class="hero-button">Send Message</button>
+    <form name="ContactForm" action="thankyou2.html"> 
+        <input type="hidden" name="access_key" value="4eb6db24-84b0-413d-914b-84ffa39ad8a2">
+
+        <input type="text" name="fname" id="cFname" placeholder="Enter your first name">
+        <span id="cFnameError" class="Error"></span>
+
+        
+        <input type="text" name="lname" id="cLname" placeholder="Enter your last name">
+        <span id="cLnameError" class="Error"></span>
+
+        
+        <input type="email" name="email" id="cEmail" placeholder="Enter your email address">
+        <span id="cEmailError" class="Error"></span>
+
+        <input type="text" name="subject" id="cSubject" placeholder="Enter your subject">
+        <span id="cSubjectError" class="Error"></span>
+
+        <textarea rows="8" name="message" id="cMessage" placeholder="Message"></textarea>
+        <span id="cMessageError" class="Error"></span>
+
+        <button type="submit" class="hero-button" onclick="return ValidateContactForm()">Send Message</button>
     </form>
 </div>
     </div>
